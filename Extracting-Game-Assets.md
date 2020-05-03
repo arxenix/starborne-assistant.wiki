@@ -30,4 +30,6 @@ So far, the asset bundle names I know of are:
 - Misc: sector_icons, game_progress, game_event_backgrounds, daily_challenge, wiki, bundles, platoffer, offerbundles, officers
 
 
+Once you download the asset bundle file, you can open it up in AssetStudio.
+
 
