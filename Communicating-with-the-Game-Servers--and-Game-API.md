@@ -3,7 +3,7 @@ The starborne client communicates with the game through 3 methods:
 2. the Game server's HTTP API e.g. https://starbornegameserver-live-02.azurewebsites.net/
 3. a SignalR WebSocket connection to the game server e.g: https://starbornegameserver-live-02.azurewebsites.net/GameHub
 
-If you want to make an application that interacts with the starborne servers, I highly recommend doing it in a language that Microsoft officially supports for its SignalR clients. (TypeScript, C#, or Java)
+If you want to make an application that interacts with the starborne servers, I highly recommend doing it in a language that Microsoft officially supports for its SignalR clients. (TypeScript, C#, or Java). Unfortunately at this time, it seems to be impossible to connect *directly* to the game servers via a browser due to restrictions on the browser WebSocket API
 
 The connection steps are as follows:
 
