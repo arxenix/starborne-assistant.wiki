@@ -88,7 +88,7 @@ The connection steps are as follows:
 5. Establish SignalR WebSocket connection
     1. The client communicates with the game server via SignalR using a websocket backend at `${ServerUrl}/GameHub`
     2. The server requires the access token header to be sent along with the websocket. Unfortunately, this is impossible in a web browser. Therefore, all custom clients need to be running on-device/on-server. See [here](https://docs.microsoft.com/en-us/aspnet/core/signalr/authn-and-authz?view=aspnetcore-3.1#bearer-token-authentication) for details.
-    3. Use one of Microsoft's signalR client libs to do this. Take a look at the decompiled code to see how exactly the HubConnection is built (Starborne.Client.Assets.Code.Components.Network.GameServerHandler.CreateHubRelay(string))
+    3. Use one of Microsoft's signalR client libs to do this. Take a look at the decompiled code to see how exactly the HubConnection is built (`Starborne.Client.Assets.Code.Components.Network.GameServerHandler.CreateHubRelay(string)`)
 6. Once connected, send an "EnterGame" SignalR message with the required parameters.
 
         {
