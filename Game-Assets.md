@@ -13,10 +13,10 @@ UnitAssets.GetObject<Material>("ships_models", UnitAssets.HarvestMat(type), dele
 				this.SetData();
 			}, this);
 ```
-`"ships_models"`, is the asset bundle name, and you can download it from the URL `https://starbornemedia.blob.core.windows.net/asset-bundles/live/Windows/ships_models`
+`"ships_models"`, is the asset bundle name, and you can download it from the URL `${ASSET_BUNDLE_URL}/Windows/${ASSET_BUNDLE_NAME}`. So, `https://starbornemedia.blob.core.windows.net/asset-bundles/live/Windows/ships_models`.
 
 
-So far, the asset bundle URLs I know of are:
+So far, the asset bundle names I know of are:
 
 - Ship models/textures: ships_models
 - Ship artwork: ships
