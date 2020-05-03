@@ -101,4 +101,4 @@ The connection steps are as follows:
         }
     
 7. Now, you are fully connected! You will start receiving all SignalR messages and can send any SignalR messages that require the player to be connected to the server. 
-8. To figure out what SignalR messages you can send and their required parameters, you will need to decompile the game with dnSpy and look at the code. Most of what you will need is in the class `ClientGameHub`
+8. To figure out what SignalR messages you can send and their required parameters, you will need to decompile the game with dnSpy and look at the code. Most of what you will need is in the class `Starborne.Client.Assets.Code.SignalR.ClientGameHub`
