@@ -71,10 +71,11 @@ The connection steps are as follows:
                  ...
                ]
            }
-    3. The Game server API URL is at `Games[index].Server.Url
+    3. The game server API URL (ServerUrl) is at `Games[index].Server.Url
+    4. The game server Id (GameId) is at `Games[index].Id`
 4. Join specific game server
     1. POST to `${GlobalApiUrl}/api/Player/JoinServer` with data (application/x-www-form-urlencoded):
-        - `GameId: ${GAME_SERVER_ID}`
+        - `GameId: ${GameId}`
 
     2. Response JSON will contain the important fields `PlayerIdGlobal`, `PlayerJoinToken`, and `ServerUrl`. 
 
