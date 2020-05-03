@@ -33,7 +33,7 @@ The connection steps are as follows:
 
     4. We can now use the access token to authenticate requests we make to any endpoints. We do this by adding the header `Authorization: Bearer ${ACCESS_TOKEN}`.
 3. Get the list of games
-    1. GET `${GlobalApiUrl}/api/Player/ListGames` with our access token header
+    1. POST `${GlobalApiUrl}/api/Player/ListGames` with our access token header
     2. response will be JSON, as follows: 
 
            {
